@@ -18,5 +18,6 @@
 ![image](https://user-images.githubusercontent.com/44606213/84561758-1f461480-ad8a-11ea-890f-32066d687671.png)
 ![image](https://user-images.githubusercontent.com/44606213/84561763-2836e600-ad8a-11ea-8314-9ff124b4a8c4.png)
 ![image](https://user-images.githubusercontent.com/44606213/84561767-2ff68a80-ad8a-11ea-90c4-1a1d08baf830.png)
-
-
+# 4. Key feature & Evaluation
+![image](https://user-images.githubusercontent.com/44606213/84561798-6502dd00-ad8a-11ea-8e45-d1c7b50f94f1.png)
+![image](https://user-images.githubusercontent.com/44606213/84561812-84016f00-ad8a-11ea-9b45-4f1e984529dd.png)
