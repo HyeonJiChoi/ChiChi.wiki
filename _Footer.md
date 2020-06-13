@@ -14,6 +14,9 @@
 ![image](https://user-images.githubusercontent.com/44606213/84561721-bf4f6e00-ad89-11ea-8982-5aa0ec8c0f79.png)
 ![image](https://user-images.githubusercontent.com/44606213/84561726-cc6c5d00-ad89-11ea-96fb-170171834227.png)
 ![image](https://user-images.githubusercontent.com/44606213/84561740-de4e0000-ad89-11ea-9c31-30f8fe4d32cc.png)
+# 3. Program Strategy
+![image](https://user-images.githubusercontent.com/44606213/84561758-1f461480-ad8a-11ea-890f-32066d687671.png)
+![image](https://user-images.githubusercontent.com/44606213/84561763-2836e600-ad8a-11ea-8314-9ff124b4a8c4.png)
+![image](https://user-images.githubusercontent.com/44606213/84561767-2ff68a80-ad8a-11ea-90c4-1a1d08baf830.png)
 
-![image](https://user-images.githubusercontent.com/44606213/84561746-f291fd00-ad89-11ea-9d26-597143f698b3.png)
 
