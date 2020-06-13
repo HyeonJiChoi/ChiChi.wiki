@@ -1,4 +1,4 @@
-# 1. Introduce of API
+## 1. Introduce of API
 ![ezgif com-video-to-gif (1)](https://user-images.githubusercontent.com/44078732/84570660-e2017700-adc9-11ea-86d2-3ff58e2af074.gif)
 
 - We make API the source of problems by connecting them through fragments.
@@ -6,7 +6,7 @@
 - Examples of this problem are current date(3 multiple-choice), season(2 multiple-choice), calculation problem(3 multiple-choice), and CDT.
 - This problem are exchanged at 20 sec, CDT is 1 min
 
-# 2. Description of files
+## 2. Description of files
 In the APIS, you can get source and resource.
 In java, TestScreen.java is MainActivity. 
 
@@ -14,12 +14,12 @@ And InspectorBlankFragment.java(FirstFragment), InspectorTestProblemList2.java(2
 
 DrawCDTCanvas.java, GetCDTScore.java are java file for InspectorTestProblemCDT.java
 
-# 2. How to use
+## 3. How to use
 If you want use all codes, you should change package
 ```javascript
 package yourpackage.package.package;
 ```
-## 2 multiple-choice
+### 2 multiple-choice
 You want to use 2 multiple-choice, you should Input codes in onChangeFragment() of TestScreen.java.
 And you input first choice, second choice, answer in show_2problem().
 For example, You want to make season problem.
@@ -41,7 +41,7 @@ public void onChangeFragment() {
                     show_2problem(seasons[0], seasons[1], answer);
                     break;
 ```
-## 3 multiple-choice
+### 3 multiple-choice
 You want to use 3 multiple-choice, you should Input codes in onChangeFragment() of TestScreen.java.
 And you input first choice, second choice, third choice, answer in show_3problem().
 For example, You want to make calculation problem.
@@ -65,7 +65,7 @@ public void onChangeFragment() {
                     show_2problem(numbers[0], numbers[1], numbers[2], answer);
                     break;
 ```
-## CDT
+### CDT
 You want to use CDT, you should Input codes in onChangeFragment() of TestScreen.java.
 And you input set hour in show_CDTProblem.
 For example, You want to make calculation problem.
