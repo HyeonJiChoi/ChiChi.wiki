@@ -3,6 +3,7 @@
 
 <p align="center"><strong>
 "Dementia Screening Test Model and Automated Inspection Methods using K-MMSE and CDT 
+
 in the Mobile Environment"
 </strong></p>
 
