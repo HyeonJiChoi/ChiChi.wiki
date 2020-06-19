@@ -6,3 +6,10 @@ Dementia is a symptom group that it gradually progresses and has characteristics
 
 Therefore, We propose and improved inspection technique and automated evaluation method by utilizing various personal information to make up for the above problems. Also, it is optimized for the mobile environment so that it can be easily accessed by various age groups as well as the elderly.
 So it is expected to diagnosed early and treated.
+
+# System Structure
+![그림1](https://user-images.githubusercontent.com/44078732/85127855-28901f00-b26b-11ea-8381-191b431d0082.png)
+
+The system structure for implementing the automated dementia evaluation scale of this study, and in this study, Google's Firebase was used to store user data.
+The dementia test consists of a total of four sets, and the problems that make up each test are all obtained from Firebase. After the test, the score is calculated, and the next test can be scheduled and proceeded.
+When all tests are completed, the degree of dementia is determined in the score calculation section and stored in Firebase.
