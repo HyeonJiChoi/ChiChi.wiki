@@ -8,7 +8,7 @@ Therefore, We propose and improved inspection technique and automated evaluation
 So it is expected to diagnosed early and treated.
 
 # System Structure
-![image](https://user-images.githubusercontent.com/44078732/85128208-cf74bb00-b26b-11ea-9f70-fb3b73fcbee1.png)
+![image](https://user-images.githubusercontent.com/44078732/85128313-f7fcb500-b26b-11ea-9b35-f3a25ed3bb6a.png)
 
 The system structure for implementing the automated dementia evaluation scale of this study, and in this study, Google's Firebase was used to store user data.
 The dementia test consists of a total of four sets, and the problems that make up each test are all obtained from Firebase. After the test, the score is calculated, and the next test can be scheduled and proceeded.
