@@ -1,6 +1,6 @@
 # Introduction
 ![image](https://user-images.githubusercontent.com/44078732/85128572-896c2700-b26c-11ea-87b1-ec2e7150151d.png)
-###"Dementia Screening Test Model and Automated Inspection Methods using K-MMSE and CDT in the Mobile Environment"
+### "Dementia Screening Test Model and Automated Inspection Methods using K-MMSE and CDT in the Mobile Environment"
 
 In recent, as the world's average life expectancy increases, the elderly population is rapidly increasing due to the low birth rate and the development of medical technology.
 As a result, the number of dementia patients has gradually increased, and recently, the burden of the elderly with dementia has become a serious social problem. 
