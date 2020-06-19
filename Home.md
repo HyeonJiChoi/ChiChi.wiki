@@ -1,7 +1,7 @@
 # Introduction
-<strong align="center">
 ![image](https://user-images.githubusercontent.com/44078732/85128572-896c2700-b26c-11ea-87b1-ec2e7150151d.png)
 
+<strong align="center">
 **Dementia Screening Test Model and Automated Inspection Methods using K-MMSE and CDT in the Mobile Environment**
 </strong >
 
