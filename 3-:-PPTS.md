@@ -27,3 +27,7 @@
 # 5. Key feature & Evaluation
 ![image](https://user-images.githubusercontent.com/44606213/84561798-6502dd00-ad8a-11ea-8e45-d1c7b50f94f1.png)
 ![image](https://user-images.githubusercontent.com/44078732/84653142-d63bbf00-af47-11ea-8253-21198b7f750d.png)
+
+# 6. Marketing Plan
+![image](https://user-images.githubusercontent.com/44606213/85686728-2dd9e780-b70b-11ea-87f0-9e64de0adf98.png)
+![image](https://user-images.githubusercontent.com/44606213/85686797-3b8f6d00-b70b-11ea-8ef9-d5d7013c8e70.png)
